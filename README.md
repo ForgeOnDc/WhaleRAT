@@ -25,7 +25,7 @@
 
 ---
 
-## 🎥 Demo Control Video
+## 🎥 Demo Video
 
 <div align="center">
 
